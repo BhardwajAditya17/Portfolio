@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aditya Bhardwaj</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header id="hero" class="hero-section">
+        <div class="home">
+            <img src="portfolioPhoto.jpeg" alt="Aditya Bhardwaj" class="profImg">
+            <div class="hero-content">
+                <h1>Hi, I'm <span class="highlight">Aditya Bhardwaj</span></h1>
+                <p>A passionate developer creating digital experiences.</p>
+                <a href="#projects" class="btn">View My Work</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="projects" class="projects-section">
+        <h2>Selected Projects</h2>
+        <div id="github-projects" class="project-grid">
+            <p>Loading projects...</p>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <h2>Get In Touch</h2>
+        <form id="contact-form" action="https://formspree.io/f/xbdddodl" method="POST">
+            <input type="text" name="_gotcha" style="display:none">
+            <input type="text" name="name" placeholder="Name" required>
+            <input type="email" name="_replyto" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+
+            <input type="hidden" name="_next" value="https://yourwebsite.com/thanks.html">
+
+            <button type="submit" class="btn" id="submit-btn">Send Message</button>
+            <p id="form-status" style="margin-top: 15px;"></p>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Aditya Bhardwaj. Built with passion.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
